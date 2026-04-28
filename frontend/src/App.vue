@@ -4,7 +4,7 @@
       <el-aside class="app-aside" width="220px">
         <div class="logo-section">
           <el-icon :size="36" color="#fff">
-            <Management />
+            <Tools />
           </el-icon>
           <span class="logo-text">图书分类系统</span>
         </div>
@@ -35,7 +35,7 @@
           
           <el-sub-menu index="book">
             <template #title>
-              <el-icon><Reading /></el-icon>
+              <el-icon><Document /></el-icon>
               <span>图书管理</span>
             </template>
             <el-menu-item index="/books">
@@ -113,10 +113,10 @@ import { ElMessage } from 'element-plus'
 import { 
   HomeFilled, 
   FolderOpened, 
-  Reading, 
+  Document, 
   Connection, 
   List,
-  Management,
+  Tools,
   UserFilled,
   ArrowDown
 } from '@element-plus/icons-vue'

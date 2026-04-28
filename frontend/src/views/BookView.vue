@@ -5,7 +5,7 @@
         <el-card class="stat-card" shadow="never">
           <div class="stat-content">
             <div class="stat-icon primary">
-              <el-icon :size="28"><Reading /></el-icon>
+              <el-icon :size="28"><Document /></el-icon>
             </div>
             <div class="stat-info">
               <span class="stat-value">{{ bookList.length }}</span>
@@ -31,7 +31,7 @@
         <el-card class="stat-card" shadow="never">
           <div class="stat-content">
             <div class="stat-icon warning">
-              <el-icon :size="28"><Money /></el-icon>
+              <el-icon :size="28"><TrendCharts /></el-icon>
             </div>
             <div class="stat-info">
               <span class="stat-value">¥{{ totalPrice }}</span>
@@ -116,7 +116,7 @@
               <template #default="scope">
                 <div class="title-cell">
                   <div class="book-icon">
-                    <el-icon :size="24" color="#409eff"><Reading /></el-icon>
+                    <el-icon :size="24" color="#409eff"><Document /></el-icon>
                   </div>
                   <div class="book-info">
                     <span class="book-title">{{ scope.row.title }}</span>
@@ -302,9 +302,8 @@ import {
   Edit, 
   Delete, 
   Document,
-  Reading,
   FolderOpened,
-  Money,
+  TrendCharts,
   Clock,
   Calendar,
   InfoFilled,

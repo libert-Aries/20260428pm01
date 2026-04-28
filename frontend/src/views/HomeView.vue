@@ -22,7 +22,7 @@
           </div>
           <div class="welcome-illustration">
             <el-icon :size="120" color="#409eff">
-              <Library />
+              <Document />
             </el-icon>
           </div>
         </div>
@@ -160,8 +160,6 @@
 import { ref, reactive } from 'vue'
 import { 
   FolderOpened, 
-  Reading, 
-  Library, 
   Folder, 
   Document, 
   TrendCharts,
@@ -190,7 +188,7 @@ const quickLinks = [
     path: '/books',
     title: '图书管理',
     description: '管理图书信息和详情',
-    icon: 'Reading',
+    icon: 'Document',
     gradient: { from: '#f093fb', to: '#f5576c' }
   },
   {
