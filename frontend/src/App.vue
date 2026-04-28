@@ -44,6 +44,17 @@
             </el-menu-item>
           </el-sub-menu>
           
+          <el-sub-menu index="order">
+            <template #title>
+              <el-icon><TrendCharts /></el-icon>
+              <span>订购管理</span>
+            </template>
+            <el-menu-item index="/orders">
+              <el-icon><List /></el-icon>
+              <span>订购单列表</span>
+            </el-menu-item>
+          </el-sub-menu>
+          
           <el-menu-item index="/test">
             <el-icon><Connection /></el-icon>
             <span>连接测试</span>
@@ -118,7 +129,8 @@ import {
   List,
   Tools,
   UserFilled,
-  ArrowDown
+  ArrowDown,
+  TrendCharts
 } from '@element-plus/icons-vue'
 
 const route = useRoute()
@@ -137,6 +149,11 @@ const breadcrumbs = computed(() => {
       { name: '首页', path: '/' },
       { name: '图书管理', path: '' },
       { name: '图书列表', path: '/books' }
+    ],
+    '/orders': [
+      { name: '首页', path: '/' },
+      { name: '订购管理', path: '' },
+      { name: '订购单列表', path: '/orders' }
     ],
     '/test': [
       { name: '首页', path: '/' },

@@ -28,6 +28,12 @@ public class Book {
     @Column(length = 500)
     private String description;
 
+    @Column(nullable = false)
+    private Integer stock = 0;
+
+    @Column(nullable = false)
+    private Integer minStock = 0;
+
     @ManyToOne(fetch = FetchType.EAGER)
     @JoinColumn(name = "category_id", nullable = false)
     private Category category;
