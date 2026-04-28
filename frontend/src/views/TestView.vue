@@ -10,8 +10,8 @@
       <el-divider>测试接口</el-divider>
 
       <div class="test-buttons">
-        <el-button type="primary" @click="testHello">测试 Hello 接口</el-button>
-        <el-button type="success" @click="testConnection">测试连接接口</el-button>
+        <el-button type="primary" @click="handleTestHello">测试 Hello 接口</el-button>
+        <el-button type="success" @click="handleTestConnection">测试连接接口</el-button>
       </div>
 
       <el-divider>响应结果</el-divider>
@@ -41,14 +41,14 @@
 
 <script setup>
 import { ref } from 'vue'
-import { testHello, testConnection } from '../api/test'
+import { testHello as apiTestHello, testConnection as apiTestConnection } from '../api/test'
 import { ElMessage } from 'element-plus'
 
 const responseData = ref(null)
 
-const testHello = async () => {
+const handleTestHello = async () => {
   try {
-    const res = await testHello()
+    const res = await apiTestHello()
     responseData.value = res
     ElMessage.success('Hello 接口测试成功！')
   } catch (error) {
@@ -56,9 +56,9 @@ const testHello = async () => {
   }
 }
 
-const testConnection = async () => {
+const handleTestConnection = async () => {
   try {
-    const res = await testConnection()
+    const res = await apiTestConnection()
     responseData.value = res
     ElMessage.success('连接接口测试成功！')
   } catch (error) {
